@@ -1,4 +1,4 @@
-# 
+# Melhor Ollama extensões. Com suporte multimodal e integração de API — otimizado para máximo desempenho e eficiência.
 
 
 
